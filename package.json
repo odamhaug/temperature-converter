@@ -1,0 +1,9 @@
+{
+  "name": "temperature-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small Node and browser temperature converter for testing a local development setup.",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
