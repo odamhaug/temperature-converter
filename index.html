@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <p class="eyebrow">Browser Test Project</p>
+        <h1>Temperature Converter</h1>
+        <p class="intro">
+          Use this small GUI to verify local browser-based projects work on your machine.
+        </p>
+
+        <form id="converter-form" class="converter-form">
+          <label class="field">
+            <span>Temperature value</span>
+            <input id="temperature-value" name="temperature" type="number" step="any" placeholder="25">
+          </label>
+
+          <label class="field">
+            <span>Convert from</span>
+            <select id="temperature-scale" name="scale">
+              <option value="C">Celsius</option>
+              <option value="F">Fahrenheit</option>
+            </select>
+          </label>
+
+          <button type="submit">Convert</button>
+        </form>
+
+        <section class="result-card" aria-live="polite">
+          <p class="result-label">Result</p>
+          <p id="result" class="result">Enter a value and choose a scale.</p>
+          <p id="detail" class="detail"></p>
+        </section>
+
+        <section class="history-card">
+          <div class="history-header">
+            <p class="result-label">Session History</p>
+            <button id="clear-history" type="button" class="secondary">Clear</button>
+          </div>
+          <ul id="history" class="history-list"></ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
